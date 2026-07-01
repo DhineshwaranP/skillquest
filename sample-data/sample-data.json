@@ -1,0 +1,49 @@
+{
+  "users": [
+    {
+      "name": "Admin User",
+      "email": "admin@skillsmart.test",
+      "password": "Admin@12345",
+      "role": "admin"
+    },
+    {
+      "name": "Sample Student",
+      "email": "student@skillsmart.test",
+      "password": "Student@12345",
+      "role": "student",
+      "profile": {
+        "education": "B.Tech Computer Science",
+        "careerGoal": "Frontend Developer",
+        "location": "Hyderabad"
+      }
+    }
+  ],
+  "skills": [
+    { "name": "JavaScript", "category": "Programming" },
+    { "name": "React.js", "category": "Programming" },
+    { "name": "Node.js", "category": "Programming" },
+    { "name": "MongoDB", "category": "Technical" },
+    { "name": "REST APIs", "category": "Technical" },
+    { "name": "Data Analysis", "category": "Technical" },
+    { "name": "Python", "category": "Programming" },
+    { "name": "Problem Solving", "category": "Soft Skills" },
+    { "name": "Team Communication", "category": "Communication" },
+    { "name": "Presentation", "category": "Communication" },
+    { "name": "Leadership", "category": "Soft Skills" },
+    { "name": "Cloud Basics", "category": "Technical" }
+  ],
+  "jobs": [
+    {
+      "title": "Frontend Developer",
+      "requiredSkills": ["JavaScript", "React.js", "REST APIs", "Team Communication"]
+    },
+    {
+      "title": "Backend Developer",
+      "requiredSkills": ["Node.js", "MongoDB", "REST APIs", "Problem Solving"]
+    },
+    {
+      "title": "Data Analyst",
+      "requiredSkills": ["Python", "Data Analysis", "Presentation", "Problem Solving"]
+    }
+  ]
+}
